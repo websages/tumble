@@ -54,17 +54,17 @@
     {
       "attr_path": "flyctl",
       "broken": false,
-      "derivation": "/nix/store/z68mrnf8r1k8m2lda9vpyfsrkwahigak-flyctl-0.5.5.drv",
+      "derivation": "/nix/store/7j28jlw44lv9jmk4q8p4116jnivn5v26-flyctl-0.5.5.drv",
       "description": "Command line tools for fly.io services",
       "install_id": "flyctl",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "flyctl-0.5.5",
       "pname": "flyctl",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T05:47:34.215999Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T05:52:02.209061Z",
       "stabilities": [
         "unstable"
       ],
@@ -74,7 +74,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/8wy63x5s1mpwmkg0d6z60axh98qxagdm-flyctl-0.5.5"
+        "out": "/nix/store/j2jb7wzxi7v8arp1k84idhnvyi6yxsfl-flyctl-0.5.5"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -83,17 +83,17 @@
     {
       "attr_path": "flyctl",
       "broken": false,
-      "derivation": "/nix/store/axingba6rglwhkc02jrpa2r1payiiyy9-flyctl-0.5.5.drv",
+      "derivation": "/nix/store/2mdazrb1zky7k5b2dmaxc80dglmd4yrf-flyctl-0.5.5.drv",
       "description": "Command line tools for fly.io services",
       "install_id": "flyctl",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "flyctl-0.5.5",
       "pname": "flyctl",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:14:30.251363Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:21:12.221923Z",
       "stabilities": [
         "unstable"
       ],
@@ -103,7 +103,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/xh8gn9qdglbp482j2s1nfh7fvv2aff0k-flyctl-0.5.5"
+        "out": "/nix/store/q9lfrbnlkqqi48i6bvapz1smrkniy6nl-flyctl-0.5.5"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -112,17 +112,17 @@
     {
       "attr_path": "flyctl",
       "broken": false,
-      "derivation": "/nix/store/rb2s7a0ac1hqzhbqwkihvhywsdxdlh7a-flyctl-0.5.5.drv",
+      "derivation": "/nix/store/4d6pwazd21s1r65s6nhmzcfj8lxmfb15-flyctl-0.5.5.drv",
       "description": "Command line tools for fly.io services",
       "install_id": "flyctl",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "flyctl-0.5.5",
       "pname": "flyctl",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:43:09.305249Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:54:37.670220Z",
       "stabilities": [
         "unstable"
       ],
@@ -132,7 +132,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/fxp1n6gkyvpa4liiiyy7dqclgx8rk05a-flyctl-0.5.5"
+        "out": "/nix/store/aafr89pzidsn87rgkyh8cvl4livwyd81-flyctl-0.5.5"
       },
       "system": "x86_64-linux",
       "group": "toplevel",
@@ -141,17 +141,17 @@
     {
       "attr_path": "gnumake",
       "broken": false,
-      "derivation": "/nix/store/hv6zcggkmbffnx9mmmdi5ak3q3xxrjj7-gnumake-4.4.1.drv",
+      "derivation": "/nix/store/9x60jl1f9hq1bx4n8mm0qyargm08amf9-gnumake-4.4.1.drv",
       "description": "Tool to control the generation of non-source files from sources",
       "install_id": "gnumake",
       "license": "GPL-3.0-or-later",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "gnumake-4.4.1",
       "pname": "gnumake",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T05:47:34.227476Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T05:52:02.218055Z",
       "stabilities": [
         "unstable"
       ],
@@ -162,10 +162,10 @@
         "out"
       ],
       "outputs": {
-        "doc": "/nix/store/l5jys8b70zvgjrf6b8kyf9fvwicrzqvq-gnumake-4.4.1-doc",
-        "info": "/nix/store/0g23c1vmpgnqxfwryajimk83ivl5jcqn-gnumake-4.4.1-info",
-        "man": "/nix/store/4ycj844zjfpgv4dldll9qm2mw0sz0kc8-gnumake-4.4.1-man",
-        "out": "/nix/store/n6xg63cj0xxkkfa6rzg7h46r0grjwirp-gnumake-4.4.1"
+        "doc": "/nix/store/xbvnmcmc39wagw5a6l2f06wdd71810cj-gnumake-4.4.1-doc",
+        "info": "/nix/store/hc41y6xdcilm2fi1lvr4y2vpwamsf0d7-gnumake-4.4.1-info",
+        "man": "/nix/store/b5zn1wqbni8ha8gflm1n1i498yjmxlmr-gnumake-4.4.1-man",
+        "out": "/nix/store/p8p9kvbkmhgw84axmqjkva931gf3hc6d-gnumake-4.4.1"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -174,17 +174,17 @@
     {
       "attr_path": "gnumake",
       "broken": false,
-      "derivation": "/nix/store/4sgpkpdjlyzmf3r1x3i6y780x8q91f65-gnumake-4.4.1.drv",
+      "derivation": "/nix/store/mdrivlyyfb61pkh171wmhcp7cw7lkjif-gnumake-4.4.1.drv",
       "description": "Tool to control the generation of non-source files from sources",
       "install_id": "gnumake",
       "license": "GPL-3.0-or-later",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "gnumake-4.4.1",
       "pname": "gnumake",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:14:30.321470Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:21:12.233109Z",
       "stabilities": [
         "unstable"
       ],
@@ -195,11 +195,11 @@
         "out"
       ],
       "outputs": {
-        "debug": "/nix/store/rjmj14przg7ibn3394m9pi9b32nr1xfg-gnumake-4.4.1-debug",
-        "doc": "/nix/store/6dxivgm6h40842cw16m20ff1qh55d0zx-gnumake-4.4.1-doc",
-        "info": "/nix/store/rv0573pn07bff72j74isnkbvlcknc8rc-gnumake-4.4.1-info",
-        "man": "/nix/store/sghsalnxqi9ncdsyndl1jb72v9g8kipk-gnumake-4.4.1-man",
-        "out": "/nix/store/1w1l6vb50xhqh8mih8r1006kh6r5zzqq-gnumake-4.4.1"
+        "debug": "/nix/store/x450fzw9j1lmllrsicxxw6pczjg0hz5g-gnumake-4.4.1-debug",
+        "doc": "/nix/store/slr9hz85aax60vcj9ap0ngaggjswmhkb-gnumake-4.4.1-doc",
+        "info": "/nix/store/z3rcbrr336naxp8pnrfpfycab5r7bvqf-gnumake-4.4.1-info",
+        "man": "/nix/store/ai91svcwiyg660k307gjw7vvpwgl6h7f-gnumake-4.4.1-man",
+        "out": "/nix/store/6d8nbrnk1hsqjb8lwh7d2l126ggcwj84-gnumake-4.4.1"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -208,17 +208,17 @@
     {
       "attr_path": "gnumake",
       "broken": false,
-      "derivation": "/nix/store/m8lndk1mvnsfh158akwaid14h35ysnbq-gnumake-4.4.1.drv",
+      "derivation": "/nix/store/0w1gbzr7rgi2s4whjqdlgjk8pqppxza9-gnumake-4.4.1.drv",
       "description": "Tool to control the generation of non-source files from sources",
       "install_id": "gnumake",
       "license": "GPL-3.0-or-later",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "gnumake-4.4.1",
       "pname": "gnumake",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:43:09.317129Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:54:37.684131Z",
       "stabilities": [
         "unstable"
       ],
@@ -229,11 +229,11 @@
         "out"
       ],
       "outputs": {
-        "debug": "/nix/store/c7snbj1699ddfvksw3inkhm70h4bi5fk-gnumake-4.4.1-debug",
-        "doc": "/nix/store/qzmsiv41am20qrcbmmjm35sgcf36kj2d-gnumake-4.4.1-doc",
-        "info": "/nix/store/6vy5ykbw9jm4flcf3x9gwrsh2wc8vrl9-gnumake-4.4.1-info",
-        "man": "/nix/store/mmll7phz38yrlh3kgil8a2n91m89s41z-gnumake-4.4.1-man",
-        "out": "/nix/store/71c91xjkcj07khl9imgmgji5wzrxwy65-gnumake-4.4.1"
+        "debug": "/nix/store/vl5qvwmfcnhs31xagl5k3q9dn8qivmpw-gnumake-4.4.1-debug",
+        "doc": "/nix/store/rl150r47hghb660vv7qn92f5dja97li2-gnumake-4.4.1-doc",
+        "info": "/nix/store/d70pbgg7z75zzq0hp9mrzsrr8flph3sx-gnumake-4.4.1-info",
+        "man": "/nix/store/a9ax2yz4p2p1kb20brnj9z4pdjy9bzk0-gnumake-4.4.1-man",
+        "out": "/nix/store/k9pmppn7xcyvnbd4i5n54sgdljc88da9-gnumake-4.4.1"
       },
       "system": "x86_64-linux",
       "group": "toplevel",
@@ -242,27 +242,27 @@
     {
       "attr_path": "go",
       "broken": false,
-      "derivation": "/nix/store/vrm6p38yaibshgggvzlk5qx35g89fj5i-go-1.27.3.drv",
+      "derivation": "/nix/store/fjig3i50qxzcivd4np9dp24q835nck18-go-1.27.4.drv",
       "description": "Go Programming language",
       "install_id": "go",
       "license": "BSD-3-Clause",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "name": "go-1.27.3",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "name": "go-1.27.4",
       "pname": "go",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T05:47:34.227573Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T05:52:02.218154Z",
       "stabilities": [
         "unstable"
       ],
       "unfree": false,
-      "version": "1.27.3",
+      "version": "1.27.4",
       "outputs_to_install": [
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/0n6nm2j8ymbrnzb9kc5y5sar4d9vp93s-go-1.27.3"
+        "out": "/nix/store/qrmxnhas12vyy551rv07zcwi6w91jykx-go-1.27.4"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -271,27 +271,27 @@
     {
       "attr_path": "go",
       "broken": false,
-      "derivation": "/nix/store/cigqxmp5f7085rbsmqpah1iarz5inj4c-go-1.27.3.drv",
+      "derivation": "/nix/store/7flnsf55lyi93w9dg16qfq6ydhi84f4m-go-1.27.4.drv",
       "description": "Go Programming language",
       "install_id": "go",
       "license": "BSD-3-Clause",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "name": "go-1.27.3",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "name": "go-1.27.4",
       "pname": "go",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:14:30.321635Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:21:12.233234Z",
       "stabilities": [
         "unstable"
       ],
       "unfree": false,
-      "version": "1.27.3",
+      "version": "1.27.4",
       "outputs_to_install": [
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/4iwsn73m5dqlvjddjnaqgy3m34kqmicw-go-1.27.3"
+        "out": "/nix/store/aaa80c8sj82cqbjr0k185w3d793fk97z-go-1.27.4"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -300,28 +300,27 @@
     {
       "attr_path": "go",
       "broken": false,
-      "derivation": "/nix/store/9sgz06v8ib2vy0mg4s68yjwkf1pyvx1z-go-1.27.3.drv",
+      "derivation": "/nix/store/rb6hcqm73yj8pcas875517gc3mbb8g2p-go-1.27.4.drv",
       "description": "Go Programming language",
       "install_id": "go",
       "license": "BSD-3-Clause",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "name": "go-1.27.3",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "name": "go-1.27.4",
       "pname": "go",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:43:09.317254Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:54:37.684260Z",
       "stabilities": [
         "unstable"
       ],
       "unfree": false,
-      "version": "1.27.3",
+      "version": "1.27.4",
       "outputs_to_install": [
-        "out",
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/6pavbn9myjkx0djx70hm7q4rdrv7q2iw-go-1.27.3"
+        "out": "/nix/store/94mdpmz6bvm0mib9db3b2shbf4dlzlzf-go-1.27.4"
       },
       "system": "x86_64-linux",
       "group": "toplevel",
@@ -330,17 +329,17 @@
     {
       "attr_path": "gum",
       "broken": false,
-      "derivation": "/nix/store/sk0bfswy3lkc47p5vczarql8kb64s3xh-gum-2.0.2.drv",
+      "derivation": "/nix/store/0xi5flzg5w2jm5rn6knhfzp48vm5k6vb-gum-2.0.2.drv",
       "description": "Tasty Bubble Gum for your shell",
       "install_id": "gum",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "gum-2.0.2",
       "pname": "gum",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T05:47:34.240136Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T05:52:02.224992Z",
       "stabilities": [
         "unstable"
       ],
@@ -350,7 +349,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/9cmv26y89rwrs3k0cjnagbxr4yqvigyh-gum-2.0.2"
+        "out": "/nix/store/xy4wda5pjblzqnv7isr1naglnp9rbw8y-gum-2.0.2"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -359,17 +358,17 @@
     {
       "attr_path": "gum",
       "broken": false,
-      "derivation": "/nix/store/aaxf903s1ral8wx3qhqwi7nh7dlvf96k-gum-2.0.2.drv",
+      "derivation": "/nix/store/1vcpq6hil8ldvrwgmfgz27rbs05gndfl-gum-2.0.2.drv",
       "description": "Tasty Bubble Gum for your shell",
       "install_id": "gum",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "gum-2.0.2",
       "pname": "gum",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:14:30.325201Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:21:12.236350Z",
       "stabilities": [
         "unstable"
       ],
@@ -379,7 +378,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/853mn5fmm4my57mbd6lx0cmwbhqq16rl-gum-2.0.2"
+        "out": "/nix/store/c97h6ip0574bl82padrxhqchyb0nqgb4-gum-2.0.2"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -388,17 +387,17 @@
     {
       "attr_path": "gum",
       "broken": false,
-      "derivation": "/nix/store/lmlggpqcmr7mwjpg5lnwx2ijg958qfbh-gum-2.0.2.drv",
+      "derivation": "/nix/store/jd2yz6h2nihjqkjnpijlvn8fp5r28csp-gum-2.0.2.drv",
       "description": "Tasty Bubble Gum for your shell",
       "install_id": "gum",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "gum-2.0.2",
       "pname": "gum",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:43:09.323625Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:54:37.690488Z",
       "stabilities": [
         "unstable"
       ],
@@ -408,7 +407,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/kmvaw7rqyjhr7abkg7i39sl0y0jgsa4b-gum-2.0.2"
+        "out": "/nix/store/h189cg14cpp6q9a77zv6vghyckjhqfhf-gum-2.0.2"
       },
       "system": "x86_64-linux",
       "group": "toplevel",
@@ -417,29 +416,29 @@
     {
       "attr_path": "imagemagick",
       "broken": false,
-      "derivation": "/nix/store/3i5pdl8c216al2rw2z5clnwqg02rmab8-imagemagick-7.1.2-35.drv",
+      "derivation": "/nix/store/hjdsrhzv3mc8cpcv515vckiz01ah0c9g-imagemagick-7.1.2-36.drv",
       "description": "Software suite to create, edit, compose, or convert bitmap images",
       "install_id": "imagemagick",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "name": "imagemagick-7.1.2-35",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "name": "imagemagick-7.1.2-36",
       "pname": "imagemagick",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T05:47:34.309945Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T05:52:02.318790Z",
       "stabilities": [
         "unstable"
       ],
       "unfree": false,
-      "version": "7.1.2-35",
+      "version": "7.1.2-36",
       "outputs_to_install": [
         "out"
       ],
       "outputs": {
-        "dev": "/nix/store/m0f832j6wv97xz4cng12apb7lv5rn7sl-imagemagick-7.1.2-35-dev",
-        "doc": "/nix/store/4c90nwm4i5k7n1l2b6r6bpa5kk4wz7bh-imagemagick-7.1.2-35-doc",
-        "out": "/nix/store/w643jf3qix22wa3iw1vlgswblrzsdvfw-imagemagick-7.1.2-35"
+        "dev": "/nix/store/j9i1qbhp2mifsw7j9lwpkml6gwpnfih6-imagemagick-7.1.2-36-dev",
+        "doc": "/nix/store/6ba9cvllz85kirsrrr2bzdw4wylxld46-imagemagick-7.1.2-36-doc",
+        "out": "/nix/store/xdjiranrz52vvn98sjkb393jd8zgx8k4-imagemagick-7.1.2-36"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -448,30 +447,30 @@
     {
       "attr_path": "imagemagick",
       "broken": false,
-      "derivation": "/nix/store/ch8s4s9mf55lxal1lqv3pgsajh9k9jxz-imagemagick-7.1.2-35.drv",
+      "derivation": "/nix/store/21zigbwcs3nwqpbg0hpl95chrprf0isc-imagemagick-7.1.2-36.drv",
       "description": "Software suite to create, edit, compose, or convert bitmap images",
       "install_id": "imagemagick",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "name": "imagemagick-7.1.2-35",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "name": "imagemagick-7.1.2-36",
       "pname": "imagemagick",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:14:30.402517Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:21:12.312133Z",
       "stabilities": [
         "unstable"
       ],
       "unfree": false,
-      "version": "7.1.2-35",
+      "version": "7.1.2-36",
       "outputs_to_install": [
         "out",
         "out"
       ],
       "outputs": {
-        "dev": "/nix/store/h1fpi1byf044k2gvv7d3hghf3zksmpgc-imagemagick-7.1.2-35-dev",
-        "doc": "/nix/store/s2r4z877y9w6x3rkmnwqr4frfrdm907c-imagemagick-7.1.2-35-doc",
-        "out": "/nix/store/mq51ygkp1nwg7yljyada1di02zibiasl-imagemagick-7.1.2-35"
+        "dev": "/nix/store/5vf2i74ljvp4360agm3ydb1bh887y5qa-imagemagick-7.1.2-36-dev",
+        "doc": "/nix/store/8zi85j27j17vx733w8xa4inc2xm774rz-imagemagick-7.1.2-36-doc",
+        "out": "/nix/store/42kmjwwcv8cqnmicj7gr08d5wlahxrwq-imagemagick-7.1.2-36"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -480,30 +479,30 @@
     {
       "attr_path": "imagemagick",
       "broken": false,
-      "derivation": "/nix/store/4n0m32a1ph8wam1bg07fx5akc2835f74-imagemagick-7.1.2-35.drv",
+      "derivation": "/nix/store/4g02gzr7fb9sjj7vfn7w6xyxzncjsykd-imagemagick-7.1.2-36.drv",
       "description": "Software suite to create, edit, compose, or convert bitmap images",
       "install_id": "imagemagick",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "name": "imagemagick-7.1.2-35",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "name": "imagemagick-7.1.2-36",
       "pname": "imagemagick",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:43:09.398372Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:54:37.845132Z",
       "stabilities": [
         "unstable"
       ],
       "unfree": false,
-      "version": "7.1.2-35",
+      "version": "7.1.2-36",
       "outputs_to_install": [
         "out",
         "out"
       ],
       "outputs": {
-        "dev": "/nix/store/qd073cjn11pqmhx0mp74jgcghwj695q3-imagemagick-7.1.2-35-dev",
-        "doc": "/nix/store/ppqyj7s36p0pr251ygqz1vn7jqfn02kn-imagemagick-7.1.2-35-doc",
-        "out": "/nix/store/0qdxkid681vmg63xsyc6y1pnpffbrxg5-imagemagick-7.1.2-35"
+        "dev": "/nix/store/isrmabqvvfp7fryaml6v8c3s02iyxmjq-imagemagick-7.1.2-36-dev",
+        "doc": "/nix/store/70wpv2s9fc86232n9lfx7rzph5d44f9r-imagemagick-7.1.2-36-doc",
+        "out": "/nix/store/hvx9lamh8w8k5p6a2vb9092bamgljlp2-imagemagick-7.1.2-36"
       },
       "system": "x86_64-linux",
       "group": "toplevel",
@@ -512,17 +511,17 @@
     {
       "attr_path": "jq",
       "broken": false,
-      "derivation": "/nix/store/0v0sjkmfcq0azsizx70mgd9hka5gjm4h-jq-1.8.2.drv",
+      "derivation": "/nix/store/51sk3j6bzchh2bh266xp7gwz8aqz93iy-jq-1.8.2.drv",
       "description": "Lightweight and flexible command-line JSON processor",
       "install_id": "jq",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "jq-1.8.2",
       "pname": "jq",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T05:47:34.311730Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T05:52:02.321259Z",
       "stabilities": [
         "unstable"
       ],
@@ -530,16 +529,14 @@
       "version": "1.8.2",
       "outputs_to_install": [
         "bin",
-        "bin",
-        "man",
         "man"
       ],
       "outputs": {
-        "bin": "/nix/store/lq43hfzpp8v2s9vwfrbhrx0grizymbd2-jq-1.8.2-bin",
-        "dev": "/nix/store/9iv19k0ns8mr91nrzyy64finyw45p0ws-jq-1.8.2-dev",
-        "doc": "/nix/store/y0jikij8mp03y1g31dsgxyb47zrka16h-jq-1.8.2-doc",
-        "man": "/nix/store/5ix3nvhgpy8lf2w5c3f0q77l7vjlw7q4-jq-1.8.2-man",
-        "out": "/nix/store/gncx3i2q7k2ysikaf884p8sjk8yxyq5s-jq-1.8.2"
+        "bin": "/nix/store/4g1ca31jj7b5ygn26av9w8xq9qsysxkj-jq-1.8.2-bin",
+        "dev": "/nix/store/1c32z9n6ar4sn5118hh5paqp4h35c69m-jq-1.8.2-dev",
+        "doc": "/nix/store/082vj02dc1nnb891xb5hfrshqr3d5qlj-jq-1.8.2-doc",
+        "man": "/nix/store/7m12xrrnkq1ys71l5fx4slw63bsajyn1-jq-1.8.2-man",
+        "out": "/nix/store/xqvjah3xpfzllx330rjk5xnd5s7ck9hy-jq-1.8.2"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -548,17 +545,17 @@
     {
       "attr_path": "jq",
       "broken": false,
-      "derivation": "/nix/store/vzni4qpnr01n0rlv5vbbmaxbnd04f151-jq-1.8.2.drv",
+      "derivation": "/nix/store/4zxizi5bs118hjn5aqfg6529m9vl71i9-jq-1.8.2.drv",
       "description": "Lightweight and flexible command-line JSON processor",
       "install_id": "jq",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "jq-1.8.2",
       "pname": "jq",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:14:30.409654Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:21:12.314867Z",
       "stabilities": [
         "unstable"
       ],
@@ -567,16 +564,14 @@
       "outputs_to_install": [
         "bin",
         "bin",
-        "bin",
-        "man",
         "man"
       ],
       "outputs": {
-        "bin": "/nix/store/qg95y8670jagfas9d4aqpsd487clksfp-jq-1.8.2-bin",
-        "dev": "/nix/store/5pawx0dpw3z6qii582nzjic02464wpj3-jq-1.8.2-dev",
-        "doc": "/nix/store/kb4p0y32m501dgq4b89as9kiiv7r80ij-jq-1.8.2-doc",
-        "man": "/nix/store/dzbp7b5i16pyjsa2c9sx13vxahjh9nfq-jq-1.8.2-man",
-        "out": "/nix/store/nbijij12bkp02p00mmvgaxicpbhb7c1d-jq-1.8.2"
+        "bin": "/nix/store/k0y48526w5ay3gixa1xg592rdp33slb0-jq-1.8.2-bin",
+        "dev": "/nix/store/mjxim07qz28rv8hpciilc6pj0l6a3d2k-jq-1.8.2-dev",
+        "doc": "/nix/store/01hjf0rvd2szxhj1wfrcdgmm3rb720hc-jq-1.8.2-doc",
+        "man": "/nix/store/3608wlg7p0wyghrnkfs9bpa4jjh3rrlj-jq-1.8.2-man",
+        "out": "/nix/store/5gr4rwixf289rzmdrbmlcsawsidglvl3-jq-1.8.2"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -585,17 +580,17 @@
     {
       "attr_path": "jq",
       "broken": false,
-      "derivation": "/nix/store/8ydjymrq0hlzxz7c1h1r1qsa19iw8js6-jq-1.8.2.drv",
+      "derivation": "/nix/store/igm13jszbc9ccczs80hvd3ml0sliwab9-jq-1.8.2.drv",
       "description": "Lightweight and flexible command-line JSON processor",
       "install_id": "jq",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "jq-1.8.2",
       "pname": "jq",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:43:09.401260Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:54:37.848193Z",
       "stabilities": [
         "unstable"
       ],
@@ -604,16 +599,14 @@
       "outputs_to_install": [
         "bin",
         "bin",
-        "bin",
-        "man",
         "man"
       ],
       "outputs": {
-        "bin": "/nix/store/nh0wly5a1h79bfjgw46sly70ljdy1xkl-jq-1.8.2-bin",
-        "dev": "/nix/store/139n7kw6nx6k64k4lv9fgrvxdn4zb1ha-jq-1.8.2-dev",
-        "doc": "/nix/store/marqbp98z757v0w2gvs1xq1p1k3kmwmz-jq-1.8.2-doc",
-        "man": "/nix/store/00sg1s16cq6vld8sg6hy6q0kpxdgqzbg-jq-1.8.2-man",
-        "out": "/nix/store/i0j6x60pzdxn349nmi0flr2r35aygvkn-jq-1.8.2"
+        "bin": "/nix/store/0vvpq4547vfdln9nqsxvk8fmhvjl72np-jq-1.8.2-bin",
+        "dev": "/nix/store/gpkb9z51ci41yksnrwvc1324bg0cfvgp-jq-1.8.2-dev",
+        "doc": "/nix/store/bl47pyzdajqjqamx8wjxdzrxh4a28gvg-jq-1.8.2-doc",
+        "man": "/nix/store/p1dl3zwhpc4dc17x0zzzfv1cc8mx1ywm-jq-1.8.2-man",
+        "out": "/nix/store/0npvzld02rhg4b3fwyliggd8n2ibkxyn-jq-1.8.2"
       },
       "system": "x86_64-linux",
       "group": "toplevel",
@@ -622,17 +615,17 @@
     {
       "attr_path": "libxml2",
       "broken": false,
-      "derivation": "/nix/store/02drb5qlrckv2znriljl20dnifymn5p7-libxml2-2.15.4.drv",
+      "derivation": "/nix/store/ici7kxmv7i1pgbql75kkaq7bbjzgp2rh-libxml2-2.15.4.drv",
       "description": "XML parsing library for C",
       "install_id": "libxml2",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "libxml2-2.15.4",
       "pname": "libxml2",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T05:47:34.318624Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T05:52:02.345174Z",
       "stabilities": [
         "unstable"
       ],
@@ -642,9 +635,9 @@
         "bin"
       ],
       "outputs": {
-        "bin": "/nix/store/kbig4nf1r78aj3xmk5gbl5w960m0ris5-libxml2-2.15.4-bin",
-        "dev": "/nix/store/2n7l9vxxqnhh5chic9dvivswllprx3cj-libxml2-2.15.4-dev",
-        "out": "/nix/store/q217gdi35g06rhcpppcsfsgykb85hjwk-libxml2-2.15.4"
+        "bin": "/nix/store/4nv9v8xbgvyfyn2bdwm52pcv4y4vnq7x-libxml2-2.15.4-bin",
+        "dev": "/nix/store/yd8sd7a469pbhwmjvbx1fmpr0fx551dw-libxml2-2.15.4-dev",
+        "out": "/nix/store/8ri745mxakb7wy8pgld25jlhi6039j0i-libxml2-2.15.4"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -653,17 +646,17 @@
     {
       "attr_path": "libxml2",
       "broken": false,
-      "derivation": "/nix/store/kj36g0vk701fab33rm48gah0jkpimvzk-libxml2-2.15.4.drv",
+      "derivation": "/nix/store/mjpabjz7acxpf2vnc9zqmp9yhghni47d-libxml2-2.15.4.drv",
       "description": "XML parsing library for C",
       "install_id": "libxml2",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "libxml2-2.15.4",
       "pname": "libxml2",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:14:30.420454Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:21:12.330669Z",
       "stabilities": [
         "unstable"
       ],
@@ -674,9 +667,9 @@
         "bin"
       ],
       "outputs": {
-        "bin": "/nix/store/8gkdxam392y5zin0m60z9910mfb7159c-libxml2-2.15.4-bin",
-        "dev": "/nix/store/lf1ibj2bl7x3ysqc6i538ak18kcgds7i-libxml2-2.15.4-dev",
-        "out": "/nix/store/3jidz6iw6l5x213lkzldpqm06jpjz75j-libxml2-2.15.4"
+        "bin": "/nix/store/ydxgnvaz89sq4ifv0v75vrxwgcspwpwb-libxml2-2.15.4-bin",
+        "dev": "/nix/store/kg41bhi6k7hbc6lb2clgfb59jax4ix1w-libxml2-2.15.4-dev",
+        "out": "/nix/store/5fwi1q0xviw5ijis16lkimpzxq5slglh-libxml2-2.15.4"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -685,17 +678,17 @@
     {
       "attr_path": "libxml2",
       "broken": false,
-      "derivation": "/nix/store/43al9s05072pg6wa31cv0d34c1cwyvg2-libxml2-2.15.4.drv",
+      "derivation": "/nix/store/fiw6p5gbl0qw2bjqv9l18gqfkkgij7an-libxml2-2.15.4.drv",
       "description": "XML parsing library for C",
       "install_id": "libxml2",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "libxml2-2.15.4",
       "pname": "libxml2",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:43:09.412517Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:54:37.859772Z",
       "stabilities": [
         "unstable"
       ],
@@ -706,9 +699,9 @@
         "bin"
       ],
       "outputs": {
-        "bin": "/nix/store/vpqqi3c8hbd0rvzg71nsdw9031gs5f3p-libxml2-2.15.4-bin",
-        "dev": "/nix/store/y20xzn5n8gaa6ax0ndk4d7wnm0h2wb4b-libxml2-2.15.4-dev",
-        "out": "/nix/store/wa7a9r7b6asfir8r8wdp7wbzx3dj8qhm-libxml2-2.15.4"
+        "bin": "/nix/store/53lzbxjsjdhfvszdb35rwhg2c535mqnd-libxml2-2.15.4-bin",
+        "dev": "/nix/store/54rpj51py2gzk4wj220zqain9d2y0qi7-libxml2-2.15.4-dev",
+        "out": "/nix/store/4janjqhfvx8iizaclqgjkj147561sn17-libxml2-2.15.4"
       },
       "system": "x86_64-linux",
       "group": "toplevel",
@@ -717,17 +710,17 @@
     {
       "attr_path": "sqlite-interactive",
       "broken": false,
-      "derivation": "/nix/store/ws93y1dz1wx85xccw73kh7z6xzys9jzy-sqlite-interactive-3.54.0.drv",
+      "derivation": "/nix/store/4rmwam8k17imxyvz151jx4hrq4px4vwr-sqlite-interactive-3.54.0.drv",
       "description": "Self-contained, serverless, zero-configuration, transactional SQL database engine",
       "install_id": "sqlite-interactive",
       "license": "blessing",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "sqlite-interactive-3.54.0",
       "pname": "sqlite-interactive",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T05:47:34.655555Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T05:52:02.648108Z",
       "stabilities": [
         "unstable"
       ],
@@ -738,11 +731,11 @@
         "man"
       ],
       "outputs": {
-        "bin": "/nix/store/b1ymj7va3npqq5blqphf4hi5b0x296j9-sqlite-interactive-3.54.0-bin",
-        "dev": "/nix/store/0in4rq5nsfln0hwwzhqlpys4vbc7zgkc-sqlite-interactive-3.54.0-dev",
-        "doc": "/nix/store/c9kx2m9pfnycywzm2jy9i9v8cl62551w-sqlite-interactive-3.54.0-doc",
-        "man": "/nix/store/k88v7vk3qfdvlawnbdjqzrxc1cmjmzma-sqlite-interactive-3.54.0-man",
-        "out": "/nix/store/2v6njr1cjncilypsm9avpd669rnya6dq-sqlite-interactive-3.54.0"
+        "bin": "/nix/store/91vglmk2avlyra4d7ksf07mhdklqkh1h-sqlite-interactive-3.54.0-bin",
+        "dev": "/nix/store/xsfd1vg1s35sr6604nygfvzjh6q3xrrs-sqlite-interactive-3.54.0-dev",
+        "doc": "/nix/store/plrkykkvyq0bcjsb5wwm4k1pnan7ysiw-sqlite-interactive-3.54.0-doc",
+        "man": "/nix/store/vnqzl317d8lga3bnwr5iczbhsvhzbsxi-sqlite-interactive-3.54.0-man",
+        "out": "/nix/store/x2diwd4cfcgzr1l0akail74xvbsfl7f6-sqlite-interactive-3.54.0"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -751,17 +744,17 @@
     {
       "attr_path": "sqlite-interactive",
       "broken": false,
-      "derivation": "/nix/store/mw15y4yj1ljvy6z2v6i1pxawkvhhqx2j-sqlite-interactive-3.54.0.drv",
+      "derivation": "/nix/store/2dxsypllqd0pv2a7j5d0h69bkp2wrajz-sqlite-interactive-3.54.0.drv",
       "description": "Self-contained, serverless, zero-configuration, transactional SQL database engine",
       "install_id": "sqlite-interactive",
       "license": "blessing",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "sqlite-interactive-3.54.0",
       "pname": "sqlite-interactive",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:14:30.636712Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:21:12.547088Z",
       "stabilities": [
         "unstable"
       ],
@@ -772,12 +765,12 @@
         "man"
       ],
       "outputs": {
-        "bin": "/nix/store/k0bry8hmfr6x1nj4pbh27m4prgkx9qq4-sqlite-interactive-3.54.0-bin",
-        "debug": "/nix/store/g2fqfq76z3cffn72qkihskcbwiw9749y-sqlite-interactive-3.54.0-debug",
-        "dev": "/nix/store/kf1506dv3ayls63q1m0h2kyv8iid9afn-sqlite-interactive-3.54.0-dev",
-        "doc": "/nix/store/71vn5ky0qxz2hcjg4knh5h58mb95qfcd-sqlite-interactive-3.54.0-doc",
-        "man": "/nix/store/c4q6filgxhh56f59vmlnyr37jyjdcxzj-sqlite-interactive-3.54.0-man",
-        "out": "/nix/store/hl4s8p0bhywkkshagdcnkc8nmy5fpqs1-sqlite-interactive-3.54.0"
+        "bin": "/nix/store/44ar732v51kqqzinlqc1hzsn9yg1q1r6-sqlite-interactive-3.54.0-bin",
+        "debug": "/nix/store/bp584v0yyv1zjylagn5r15v327r73y5w-sqlite-interactive-3.54.0-debug",
+        "dev": "/nix/store/0b33yyim744qrx599nm6jrjqq0s0440z-sqlite-interactive-3.54.0-dev",
+        "doc": "/nix/store/7kq1p7cv4xbkiwvmaxrmf38z6m2ak7rg-sqlite-interactive-3.54.0-doc",
+        "man": "/nix/store/jvjg6xs5wz660q7zkm2q5kr230dr3dn1-sqlite-interactive-3.54.0-man",
+        "out": "/nix/store/l06kza4c9h2xhqdn6bpkc80xwfy8y2cs-sqlite-interactive-3.54.0"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -786,17 +779,17 @@
     {
       "attr_path": "sqlite-interactive",
       "broken": false,
-      "derivation": "/nix/store/bqlm7z6ymyqs09hfkhssrh40jdz12hi0-sqlite-interactive-3.54.0.drv",
+      "derivation": "/nix/store/c37m8kmhvx70p8alzy8v9fcmzrix62mi-sqlite-interactive-3.54.0.drv",
       "description": "Self-contained, serverless, zero-configuration, transactional SQL database engine",
       "install_id": "sqlite-interactive",
       "license": "blessing",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "sqlite-interactive-3.54.0",
       "pname": "sqlite-interactive",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:43:09.615709Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:54:38.061251Z",
       "stabilities": [
         "unstable"
       ],
@@ -807,12 +800,12 @@
         "man"
       ],
       "outputs": {
-        "bin": "/nix/store/rlw5dkjn5ldhkkarkii05q0f5hjhiqj0-sqlite-interactive-3.54.0-bin",
-        "debug": "/nix/store/2fcar7d9gbcidmi4py4fhw2r76555w9w-sqlite-interactive-3.54.0-debug",
-        "dev": "/nix/store/q8583f847cdx5gghpr3771mqg3acpsay-sqlite-interactive-3.54.0-dev",
-        "doc": "/nix/store/3526dkb1c0dgzma4ib2dlqnskzz0gy0l-sqlite-interactive-3.54.0-doc",
-        "man": "/nix/store/9whmaqsa8f8l91x2zd8r2vnb0dw9jpdq-sqlite-interactive-3.54.0-man",
-        "out": "/nix/store/snd39d93z2d3inn55jkh0hw4y5j6821a-sqlite-interactive-3.54.0"
+        "bin": "/nix/store/i5siq97xjkl7qlvrqhwcvqf8bbsyyq4b-sqlite-interactive-3.54.0-bin",
+        "debug": "/nix/store/kmydc58ckjv7brjvsf6pkxs3ik03m5w0-sqlite-interactive-3.54.0-debug",
+        "dev": "/nix/store/iy0adnn46wrp6j7vawf87gy5fy1469a4-sqlite-interactive-3.54.0-dev",
+        "doc": "/nix/store/4422xwlc388ngsijl2hg48sn0wqqqmi1-sqlite-interactive-3.54.0-doc",
+        "man": "/nix/store/4sfyn56df5nckf2rcnnd2g52wsahha3r-sqlite-interactive-3.54.0-man",
+        "out": "/nix/store/qdqzvk167q5m9vhlqi5hgq7avfdykmd2-sqlite-interactive-3.54.0"
       },
       "system": "x86_64-linux",
       "group": "toplevel",
@@ -821,17 +814,17 @@
     {
       "attr_path": "wrangler",
       "broken": false,
-      "derivation": "/nix/store/l0b6nn7qm9fbjqp5jxbk41lygzyllxv3-wrangler-4.156.0.drv",
+      "derivation": "/nix/store/mv917n1r6cp54525kxambjh219m5lfsp-wrangler-4.156.0.drv",
       "description": "Command-line interface for all things Cloudflare Workers",
       "install_id": "wrangler",
       "license": "[ MIT, Apache-2.0 ]",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "wrangler-4.156.0",
       "pname": "wrangler",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T05:47:34.745037Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T05:52:02.735334Z",
       "stabilities": [
         "unstable"
       ],
@@ -841,7 +834,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/6h905rgda3asaqpi5fznmbw1hhsvnlln-wrangler-4.156.0"
+        "out": "/nix/store/q3k8hb4jcwiybxf9ik6y578sq8zqzblz-wrangler-4.156.0"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -850,17 +843,17 @@
     {
       "attr_path": "wrangler",
       "broken": false,
-      "derivation": "/nix/store/i663hfy9na3zlpnqfx9bajnlp6vsqq9k-wrangler-4.156.0.drv",
+      "derivation": "/nix/store/mmdb79dx7f8k5m29jzwqqfakfa8y1p24-wrangler-4.156.0.drv",
       "description": "Command-line interface for all things Cloudflare Workers",
       "install_id": "wrangler",
       "license": "[ MIT, Apache-2.0 ]",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "wrangler-4.156.0",
       "pname": "wrangler",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:14:30.753292Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:21:12.629809Z",
       "stabilities": [
         "unstable"
       ],
@@ -870,7 +863,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/881y809njahyjfz1p1ff4091aq2pjc5k-wrangler-4.156.0"
+        "out": "/nix/store/7y2z23x5lx4808892ixs62l9iy1s879m-wrangler-4.156.0"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -879,17 +872,17 @@
     {
       "attr_path": "wrangler",
       "broken": false,
-      "derivation": "/nix/store/l0y7m0hw2r3hcz9gmvdvszzhm31p67iz-wrangler-4.156.0.drv",
+      "derivation": "/nix/store/dappmbigx0h0sahdk5r53v47qrzx0ynz-wrangler-4.156.0.drv",
       "description": "Command-line interface for all things Cloudflare Workers",
       "install_id": "wrangler",
       "license": "[ MIT, Apache-2.0 ]",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
       "name": "wrangler-4.156.0",
       "pname": "wrangler",
-      "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-      "rev_count": 1124497,
-      "rev_date": "2026-11-19T10:51:41Z",
-      "scrape_date": "2026-11-21T06:43:09.698571Z",
+      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "rev_count": 1132319,
+      "rev_date": "2026-11-29T00:24:59Z",
+      "scrape_date": "2026-11-30T06:54:38.143722Z",
       "stabilities": [
         "unstable"
       ],
@@ -899,7 +892,7 @@
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/saxhkhq63ynkb0lzrggcfid4ak2h2yic-wrangler-4.156.0"
+        "out": "/nix/store/3rns8qgv355mxzz9gj190mmmpnglrc52-wrangler-4.156.0"
       },
       "system": "x86_64-linux",
       "group": "toplevel",
